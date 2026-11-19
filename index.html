@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sukhmani Homeo Clinic | Online Homeopathic Consultation by Dr. Manjeet Kaur (BHMS)</title>
+  <meta name="description" content="Sukhmani Homeo Clinic, Fatehgarh Chowk, Hoshiarpur. Scheduled non-emergency online homeopathic consultations worldwide with Dr. Manjeet Kaur (BHMS). Consultation hours: 10:00 AM – 6:00 PM IST, 7 days a week." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Emergency Exclusion Bar -->
+  <div class="top-alert-bar" role="region" aria-label="Non-Emergency Consultation Notice">
+    <div class="container top-alert-inner">
+      <span class="alert-badge">NON-EMERGENCY ONLY</span>
+      <p>Sukhmani Homeo Clinic provides scheduled online consultations strictly for non-emergency conditions. <strong>No emergency patients accepted.</strong> For urgent or life-threatening symptoms, call local emergency services (112 / 108 in India) immediately.</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Sukhmani Homeo Clinic Home">
+        <!-- LOGO PLACEHOLDER: Replace div below with <img src="assets/logo.png" alt="Sukhmani Homeo Clinic Logo" class="brand-logo-img" /> when ready -->
+        <div class="logo-placeholder" title="Clinic Logo Placeholder (Ready for assets/logo.png)">
+          <span>LOGO</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sukhmani Homeo Clinic</span>
+          <span class="brand-sub">Fatehgarh Chowk, Hoshiarpur &bull; Online Care Worldwide</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main Navigation">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#care-scope">Care Scope</a>
+        <a href="#about-doctor">About Dr. Kaur</a>
+        <a href="#disclaimer">Disclaimer</a>
+        <a href="#booking" class="btn btn-primary btn-sm">Book Consultation</a>
+      </nav>
+
+      <div class="header-contact">
+        <span class="contact-label">10 AM – 6 PM IST (All 7 Days)</span>
+        <a href="tel:+918699586000" class="contact-phone">+91 86995-86000</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="dot"></span>
+            Global Online Homeopathic Consultations &bull; English
+          </div>
+          <h1>Individualized, Compassionate Homeopathic Care — <em>Wherever You Are</em></h1>
+          <p class="hero-lead">
+            Led by <strong>Dr. Manjeet Kaur (BHMS)</strong> from Sukhmani Homeo Clinic, Fatehgarh Chowk, Hoshiarpur. Thoughtful, case-based online homeopathic consultations for non-emergency health concerns across India and worldwide.
+          </p>
+
+          <div class="hero-meta-grid">
+            <div class="meta-card">
+              <span class="meta-title">Consultation Hours</span>
+              <strong>10:00 AM – 6:00 PM IST</strong>
+              <span class="meta-note">Open All 7 Days (Whole Week)</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-title">Direct Phone &amp; Email</span>
+              <strong>+91 86995-86000</strong>
+              <span class="meta-note">drmanjeetkaurmhp@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary btn-lg">Book Online Consultation</a>
+            <a href="#disclaimer" class="btn btn-outline btn-lg">Read Non-Emergency Policy</a>
+          </div>
+        </div>
+
+        <aside class="hero-side-card" aria-label="Important Consultation Guidelines">
+          <div class="emergency-box">
+            <div class="emergency-header">
+              <span class="warning-icon" aria-hidden="true">&#9888;</span>
+              <h2>Strictly No Emergency Patients</h2>
+            </div>
+            <p>
+              This platform does <strong>not</strong> handle medical emergencies or acute urgent care. If you experience chest pain, breathing trouble, sudden weakness, severe bleeding, high unremitting fever, or acute trauma, seek immediate in-person hospital care.
+            </p>
+          </div>
+
+          <div class="tz-helper-box">
+            <h3>Live IST Time-Zone Helper</h3>
+            <p class="tz-sub">Compare our clinic hours (<strong>10:00 AM – 6:00 PM IST</strong>) with your local time:</p>
+            <div class="tz-row">
+              <span>Current India Time (IST):</span>
+              <strong id="istClock">--:--</strong>
+            </div>
+            <div class="tz-row">
+              <span>Your Local Device Time:</span>
+              <strong id="localClock">--:--</strong>
+            </div>
+            <p class="tz-status" id="clinicStatusBadge">Checking clinic hours...</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Online Consultation Scenarios -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">End-to-End Online Care</span>
+          <h2>How Online Consultations Work</h2>
+          <p>Structured, transparent remote consultation pathways tailored for first-time, follow-up, and international patients.</p>
+        </div>
+
+        <div class="cards-grid four-col">
+          <article class="info-card">
+            <span class="step-num">01</span>
+            <h3>First-Time Consultation</h3>
+            <p>Confirm your condition is non-emergency, choose a preferred date and time slot between <strong>10:00 AM – 6:00 PM IST</strong>, and share your detailed health history.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="step-num">02</span>
+            <h3>Follow-Up Reviews</h3>
+            <p>Returning patients can easily request scheduled follow-up reviews to track symptom progression, response, and ongoing wellness guidance.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="step-num">03</span>
+            <h3>Global Time-Zone Clarity</h3>
+            <p>Patients outside India submit their local city and time zone alongside their preferred IST window so scheduling stays clear and accurate.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="step-num">04</span>
+            <h3>In-Person Referral Guidance</h3>
+            <p>Whenever a complaint requires physical examination, laboratory tests, or urgent care, you will be advised to seek appropriate in-person medical evaluation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Scope -->
+    <section id="care-scope" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Clinical Scope</span>
+          <h2>What We Address &amp; What We Exclude</h2>
+          <p>Sukhmani Homeo Clinic welcomes all non-emergency medical conditions suited for detailed homeopathic evaluation.</p>
+        </div>
+
+        <div class="scope-grid">
+          <div class="scope-card scope-included">
+            <h3>&#10003; Included: Non-Emergency Medical Conditions</h3>
+            <ul>
+              <li>Chronic and recurring health complaints requiring individualized constitutional case-taking</li>
+              <li>Seasonal, preventive, and recurring respiratory, skin, digestive, or allergy concerns</li>
+              <li>Lifestyle, stress-related, sleep, and general family wellness consultations</li>
+              <li>Follow-up consultations and review of prior diagnostic reports in a non-urgent setting</li>
+            </ul>
+          </div>
+
+          <div class="scope-card scope-excluded">
+            <h3>&#10005; Strictly Excluded: Emergencies &amp; Acute Crises</h3>
+            <ul>
+              <li>Chest pain, cardiac symptoms, severe shortness of breath, or fainting</li>
+              <li>Sudden numbness, paralysis, slurred speech, seizures, or head injury</li>
+              <li>Uncontrolled bleeding, severe trauma, burns, poisoning, or acute surgical abdomen</li>
+              <li>High rapidly worsening fever, severe dehydration, or acute psychiatric crisis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Dr. Manjeet Kaur -->
+    <section id="about-doctor" class="section section-alt">
+      <div class="container about-grid">
+        <div class="portrait-wrapper">
+          <!-- PORTRAIT PLACEHOLDER: Replace div below with <img src="assets/dr-manjeet-kaur.jpg" alt="Dr. Manjeet Kaur, BHMS" class="doctor-portrait-img" /> when ready -->
+          <div class="portrait-placeholder" role="img" aria-label="Dr. Manjeet Kaur Portrait Placeholder">
+            <div class="portrait-icon">&#129658;</div>
+            <strong>Dr. Manjeet Kaur, BHMS</strong>
+            <span>Portrait Photo Slot (Ready for upload)</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">Meet Your Physician</span>
+          <h2>Dr. Manjeet Kaur</h2>
+          <p class="doctor-creds">Bachelor of Homeopathy Medicine &amp; Science (BHMS) &bull; Baba Farid University of Health Sciences, Faridkot (2005)</p>
+          <p>
+            Dr. Manjeet Kaur brings over two decades of clinical and community healthcare experience, combining individualized classical homeopathic case management with strong diagnostic discipline and preventive health expertise.
+          </p>
+
+          <ul class="credential-list">
+            <li><strong>Private Clinical Foundation:</strong> Founded and practiced as Consulting Homeopathy Physician at <em>Sukhmani Homeopathy Clinic</em> (2005–2009), delivering ethical, patient-centered care.</li>
+            <li><strong>Public &amp; Community Health Service:</strong> Serving as Homeopathy Medical Officer under the National Rural Health Mission (NRHM) since January 2009, with Nodal Officer responsibilities in Polio Immunization, School Health Programme, and Female Foeticide Prevention initiatives.</li>
+            <li><strong>Preventive &amp; Clinical Trainings:</strong> Certified participation in Bio-Medical Waste Management, Infection Control, Cold Chain Maintenance, RTI &amp; STD Awareness, and Seasonal Disease Management (Dengue &amp; Malaria).</li>
+          </ul>
+
+          <p class="practice-note">
+            <em>Note:</em> Online consultations through Sukhmani Homeo Clinic (Fatehgarh Chowk, Hoshiarpur) are independent private teleconsultations and do not represent official government or NRHM services.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Schedule Appointment</span>
+          <h2>Book an Online Consultation</h2>
+          <p>Consultation Hours: <strong>10:00 AM – 6:00 PM IST (All 7 Days)</strong> &bull; Requests route directly to <strong>drmanjeetkaurmhp@gmail.com</strong></p>
+        </div>
+
+        <div class="booking-wrapper">
+          <!-- Emergency Screening Gate -->
+          <div class="screening-card">
+            <h3>Step 1: Mandatory Non-Emergency Confirmation</h3>
+            <p>Is this request for a medical emergency or urgent/acute distress?</p>
+            <div class="screening-options">
+              <label class="radio-pill">
+                <input type="radio" name="emergencyCheck" value="no" checked />
+                <span>No — This is a <strong>non-emergency</strong> consultation request</span>
+              </label>
+              <label class="radio-pill radio-danger">
+                <input type="radio" name="emergencyCheck" value="yes" />
+                <span>Yes — I need urgent / emergency medical help</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Emergency Diversion Screen (Hidden unless "Yes" selected) -->
+          <div id="emergencyBlockPanel" class="emergency-diversion hidden" role="alert">
+            <h3>&#9888; Immediate Action Required: Do Not Use Online Booking</h3>
+            <p>
+              Sukhmani Homeo Clinic does <strong>not</strong> accept or manage emergency patients. Please do not submit a form or wait for an email reply.
+            </p>
+            <ul>
+              <li><strong>In India:</strong> Call <strong>112</strong> or <strong>108</strong> immediately, or visit the nearest hospital emergency department.</li>
+              <li><strong>Outside India:</strong> Call your local emergency services number (e.g., 911, 999, 112, 000) or go to the nearest emergency room right away.</li>
+            </ul>
+          </div>
+
+          <!-- Booking Form -->
+          <form id="consultationForm" class="booking-form" novalidate>
+            <h3>Step 2: Patient &amp; Appointment Details</h3>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="consultType">Consultation Type *</label>
+                <select id="consultType" name="consultType" required>
+                  <option value="First-Time Online Consultation">First-Time Online Consultation</option>
+                  <option value="Follow-Up Online Consultation">Follow-Up Online Consultation</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="consultMode">Preferred Consultation Mode *</label>
+                <select id="consultMode" name="consultMode" required>
+                  <option value="Video Call">Video Call</option>
+                  <option value="Audio Call">Audio Call</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fullName">Patient Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g., Aarav Sharma" required />
+              </div>
+
+              <div class="form-group">
+                <label for="ageGender">Age &amp; Gender *</label>
+                <input type="text" id="ageGender" name="ageGender" placeholder="e.g., 34 / Male" required />
+              </div>
+
+              <div class="form-group">
+                <label for="patientEmail">Email Address *</label>
+                <input type="email" id="patientEmail" name="patientEmail" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="patientPhone">Phone Number (with Country Code) *</label>
+                <input type="tel" id="patientPhone" name="patientPhone" placeholder="e.g., +91 98765-43210 or +1 555-0199" required />
+              </div>
+
+              <div class="form-group">
+                <label for="locationTz">City, Country &amp; Local Time Zone *</label>
+                <input type="text" id="locationTz" name="locationTz" placeholder="e.g., Toronto, Canada (EST)" required />
+              </div>
+
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date *</label>
+                <input type="date" id="preferredDate" name="preferredDate" required />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="preferredSlot">Preferred Time Window (10:00 AM – 6:00 PM IST, Whole Week) *</label>
+                <select id="preferredSlot" name="preferredSlot" required>
+                  <option value="">-- Select an IST Slot --</option>
+                  <option value="10:00 AM – 11:00 AM IST">10:00 AM – 11:00 AM IST</option>
+                  <option value="11:00 AM – 12:00 PM IST">11:00 AM – 12:00 PM IST</option>
+                  <option value="12:00 PM – 01:00 PM IST">12:00 PM – 01:00 PM IST</option>
+                  <option value="01:00 PM – 02:00 PM IST">01:00 PM – 02:00 PM IST</option>
+                  <option value="02:00 PM – 03:00 PM IST">02:00 PM – 03:00 PM IST</option>
+                  <option value="03:00 PM – 04:00 PM IST">03:00 PM – 04:00 PM IST</option>
+                  <option value="04:00 PM – 05:00 PM IST">04:00 PM – 05:00 PM IST</option>
+                  <option value="05:00 PM – 06:00 PM IST">05:00 PM – 06:00 PM IST</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="chiefComplaint">Chief Non-Emergency Health Concern &amp; Duration *</label>
+                <textarea id="chiefComplaint" name="chiefComplaint" rows="4" placeholder="Describe your non-emergency symptoms, how long you have had them, and any prior diagnosis (do not enter emergency symptoms)." required></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="medicalHistory">Current Medications, Allergies, or Previous Follow-Up Reference (Optional)</label>
+                <textarea id="medicalHistory" name="medicalHistory" rows="2" placeholder="List current medications, known allergies, or approximate date of your last consultation if this is a follow-up."></textarea>
+              </div>
+            </div>
+
+            <div class="consent-box">
+              <label class="checkbox-label">
+                <input type="checkbox" id="consentCheck" required />
+                <span>
+                  I confirm that this is <strong>not a medical emergency</strong>, I have read and agree to the <a href="#disclaimer">Medical, Non-Emergency &amp; Teleconsultation Disclaimer</a>, and I consent to sending these details to <strong>drmanjeetkaurmhp@gmail.com</strong> for consultation scheduling.
+                </span>
+              </label>
+            </div>
+
+            <p id="formError" class="form-error hidden" role="alert"></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">Send Consultation Request to Clinic Email</button>
+              <span class="helper-note">Opens your email client pre-addressed to <strong>drmanjeetkaurmhp@gmail.com</strong> with a formatted summary and Reference ID.</span>
+            </div>
+          </form>
+
+          <!-- Confirmation Summary Panel -->
+          <div id="confirmationPanel" class="confirmation-card hidden" role="status">
+            <div class="confirm-badge">&#10003; Consultation Request Prepared</div>
+            <h3>Reference ID: <span id="refIdDisplay"></span></h3>
+            <p>
+              Your non-emergency consultation request has been formatted for <strong>drmanjeetkaurmhp@gmail.com</strong>. If your email app did not open automatically, use the copy button below and send it directly to <strong>drmanjeetkaurmhp@gmail.com</strong>.
+            </p>
+            <pre id="summaryPreview" class="summary-preview"></pre>
+            <div class="confirm-actions">
+              <a id="directMailtoLink" href="#" class="btn btn-primary">Open Email App Again</a>
+              <button type="button" id="copySummaryBtn" class="btn btn-outline">Copy Request Summary</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer Section -->
+    <section id="disclaimer" class="section section-alt">
+      <div class="container">
+        <div class="disclaimer-card">
+          <span class="eyebrow">Important Legal &amp; Clinical Notice</span>
+          <h2>Medical, Non-Emergency &amp; Teleconsultation Disclaimer</h2>
+          <p>
+            <strong>Strictly No Medical Emergencies:</strong> Sukhmani Homeo Clinic provides scheduled online homeopathic consultations strictly for <strong>non-emergency medical conditions</strong>. <strong>We do not accept, treat, or manage emergency patients.</strong> If you or someone else is experiencing a medical emergency or acute/urgent symptoms—including chest pain, difficulty breathing, sudden weakness or numbness, severe bleeding, high or rapidly worsening fever, severe acute pain, trauma, or any life-threatening condition—do <strong>not</strong> use this website, submit a booking form, or wait for an email or phone reply. Call your local emergency services immediately (such as <code>112</code> or <code>108</code> in India) or go to the nearest hospital emergency room.
+          </p>
+          <p>
+            <strong>Scope &amp; Limitations of Online Consultation:</strong> Online consultations are conducted remotely and cannot substitute for an in-person physical examination, urgent diagnostic testing, or emergency medical care. Homeopathic assessment depends on the accuracy and completeness of the health history you provide, and individual responses to treatment vary. No guarantee of cure or specific medical outcome is made or implied.
+          </p>
+          <p>
+            <strong>Independent Private Practice Notice:</strong> Online consultations offered through Sukhmani Homeo Clinic are independent private teleconsultations conducted by Dr. Manjeet Kaur outside official government duties and do not represent services of the Government or the National Rural Health Mission (NRHM).
+          </p>
+          <p>
+            <strong>International &amp; Local Compliance:</strong> This website is presented in English for patients worldwide. Telemedicine regulations, prescription standards, and availability of homeopathic medicines vary across countries and jurisdictions; international patients are responsible for ensuring compliance with local laws in their country of residence.
+          </p>
+          <p>
+            <strong>Privacy &amp; V1 Communication Channels:</strong> Information submitted through the booking form is sent to <strong>drmanjeetkaurmhp@gmail.com</strong> solely for appointment coordination and clinical intake review. Please avoid sending sensitive emergency details over email. For non-emergency scheduling assistance during clinic hours (<strong>10:00 AM – 6:00 PM IST, all 7 days</strong>), contact <strong>+91 86995-86000</strong> or <strong>drmanjeetkaurmhp@gmail.com</strong>. WhatsApp enquiry support will be introduced in a future update.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Sukhmani Homeo Clinic</h3>
+        <p>Dr. Manjeet Kaur, BHMS &bull; Homeopathic Physician</p>
+        <p>Fatehgarh Chowk, Hoshiarpur, Punjab, India</p>
+      </div>
+      <div>
+        <h4>Consultation Hours</h4>
+        <p><strong>10:00 AM – 6:00 PM IST</strong></p>
+        <p>Open All 7 Days (Whole Week)</p>
+        <p class="footer-note">Non-emergency online consultations only.</p>
+      </div>
+      <div>
+        <h4>Contact (V1)</h4>
+        <p>Phone: <a href="tel:+918699586000">+91 86995-86000</a></p>
+        <p>Email: <a href="mailto:drmanjeetkaurmhp@gmail.com">drmanjeetkaurmhp@gmail.com</a></p>
+        <p class="footer-note">WhatsApp enquiry coming in a future update.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Sukhmani Homeo Clinic. All rights reserved. English-only global online consultation portal (V1).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
