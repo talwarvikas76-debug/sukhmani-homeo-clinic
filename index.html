@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sukhmani Homeo Clinic | Online Homeopathic Consultation by Dr. Manjeet Kaur (BHMS)</title>
   <meta name="description" content="Sukhmani Homeo Clinic, Fatehgarh Chowk, Hoshiarpur. Scheduled non-emergency online homeopathic consultations worldwide with Dr. Manjeet Kaur (BHMS). Consultation hours: 10:00 AM – 6:00 PM IST, 7 days a week." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -23,10 +20,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Sukhmani Homeo Clinic Home">
-        <!-- LOGO PLACEHOLDER: Replace div below with <img src="assets/logo.png" alt="Sukhmani Homeo Clinic Logo" class="brand-logo-img" /> when ready -->
-        <div class="logo-placeholder" title="Clinic Logo Placeholder (Ready for assets/logo.png)">
-          <span>LOGO</span>
-        </div>
+        <div class="logo-placeholder" aria-hidden="true"><span>SH</span></div>
         <div class="brand-text">
           <span class="brand-name">Sukhmani Homeo Clinic</span>
           <span class="brand-sub">Fatehgarh Chowk, Hoshiarpur &bull; Online Care Worldwide</span>
@@ -200,7 +194,7 @@
           <h2>Dr. Manjeet Kaur</h2>
           <p class="doctor-creds">Bachelor of Homeopathy Medicine &amp; Science (BHMS) &bull; Baba Farid University of Health Sciences, Faridkot (2005)</p>
           <p>
-            Dr. Manjeet Kaur brings over two decades of clinical and community healthcare experience, combining individualized classical homeopathic case management with strong diagnostic discipline and preventive health expertise.
+            Dr. Manjeet Kaur provides scheduled homeopathic consultations for non-emergency concerns. Please contact the clinic to verify professional registration, current availability, and the suitability of an online consultation for your concern.
           </p>
 
           <ul class="credential-list">
@@ -222,21 +216,21 @@
         <div class="section-header">
           <span class="eyebrow">Schedule Appointment</span>
           <h2>Book an Online Consultation</h2>
-          <p>Consultation Hours: <strong>10:00 AM – 6:00 PM IST (All 7 Days)</strong> &bull; Requests route directly to <strong>drmanjeetkaurmhp@gmail.com</strong></p>
+          <p>Consultation Hours: <strong>10:00 AM – 6:00 PM IST (All 7 Days)</strong>. Appointment requests are prepared in your email app; an appointment is not confirmed until the clinic replies.</p>
         </div>
 
         <div class="booking-wrapper">
           <!-- Emergency Screening Gate -->
           <div class="screening-card">
             <h3>Step 1: Mandatory Non-Emergency Confirmation</h3>
-            <p>Is this request for a medical emergency or urgent/acute distress?</p>
+            <p>Is this request for a medical emergency or urgent/acute distress? Select one option to continue.</p>
             <div class="screening-options">
               <label class="radio-pill">
-                <input type="radio" name="emergencyCheck" value="no" checked />
+                <input type="radio" name="emergencyCheck" value="no" required />
                 <span>No — This is a <strong>non-emergency</strong> consultation request</span>
               </label>
               <label class="radio-pill radio-danger">
-                <input type="radio" name="emergencyCheck" value="yes" />
+                <input type="radio" name="emergencyCheck" value="yes" required />
                 <span>Yes — I need urgent / emergency medical help</span>
               </label>
             </div>
@@ -320,14 +314,9 @@
                 </select>
               </div>
 
-              <div class="form-group full-width">
-                <label for="chiefComplaint">Chief Non-Emergency Health Concern &amp; Duration *</label>
-                <textarea id="chiefComplaint" name="chiefComplaint" rows="4" placeholder="Describe your non-emergency symptoms, how long you have had them, and any prior diagnosis (do not enter emergency symptoms)." required></textarea>
-              </div>
-
-              <div class="form-group full-width">
-                <label for="medicalHistory">Current Medications, Allergies, or Previous Follow-Up Reference (Optional)</label>
-                <textarea id="medicalHistory" name="medicalHistory" rows="2" placeholder="List current medications, known allergies, or approximate date of your last consultation if this is a follow-up."></textarea>
+              <div class="form-group full-width privacy-reminder">
+                <strong>Please do not enter symptoms, diagnoses, medication lists, test results, or other medical details in this request.</strong>
+                <span>For privacy, this first step collects scheduling details only. The clinic can explain an appropriate, secure way to share clinical information if a consultation is arranged.</span>
               </div>
             </div>
 
@@ -335,7 +324,7 @@
               <label class="checkbox-label">
                 <input type="checkbox" id="consentCheck" required />
                 <span>
-                  I confirm that this is <strong>not a medical emergency</strong>, I have read and agree to the <a href="#disclaimer">Medical, Non-Emergency &amp; Teleconsultation Disclaimer</a>, and I consent to sending these details to <strong>drmanjeetkaurmhp@gmail.com</strong> for consultation scheduling.
+                  I confirm that this is <strong>not a medical emergency</strong>, I have read the <a href="#disclaimer">Medical, Non-Emergency &amp; Teleconsultation Disclaimer</a> and <a href="privacy.html">Privacy Policy</a>, and I consent to opening an email draft containing only the scheduling details I entered. I understand that this does not submit or confirm an appointment.
                 </span>
               </label>
             </div>
@@ -343,18 +332,16 @@
             <p id="formError" class="form-error hidden" role="alert"></p>
 
             <div class="form-actions">
-              <button type="submit" class="btn btn-primary btn-lg">Send Consultation Request to Clinic Email</button>
-              <span class="helper-note">Opens your email client pre-addressed to <strong>drmanjeetkaurmhp@gmail.com</strong> with a formatted summary and Reference ID.</span>
+              <button type="submit" class="btn btn-primary btn-lg">Prepare Email Request</button>
+              <span class="helper-note">Opens your email application with scheduling details only. You must send the email yourself; the clinic must reply to confirm an appointment.</span>
             </div>
           </form>
 
           <!-- Confirmation Summary Panel -->
           <div id="confirmationPanel" class="confirmation-card hidden" role="status">
-            <div class="confirm-badge">&#10003; Consultation Request Prepared</div>
-            <h3>Reference ID: <span id="refIdDisplay"></span></h3>
-            <p>
-              Your non-emergency consultation request has been formatted for <strong>drmanjeetkaurmhp@gmail.com</strong>. If your email app did not open automatically, use the copy button below and send it directly to <strong>drmanjeetkaurmhp@gmail.com</strong>.
-            </p>
+            <div class="confirm-badge">Email draft prepared — not yet sent</div>
+            <h3>Draft Reference: <span id="refIdDisplay"></span></h3>
+            <p>Your email application should open with scheduling details only. Review and send it yourself. This reference is generated in your browser and is not a clinic booking number. Your appointment is confirmed only after the clinic replies.</p>
             <pre id="summaryPreview" class="summary-preview"></pre>
             <div class="confirm-actions">
               <a id="directMailtoLink" href="#" class="btn btn-primary">Open Email App Again</a>
@@ -384,7 +371,7 @@
             <strong>International &amp; Local Compliance:</strong> This website is presented in English for patients worldwide. Telemedicine regulations, prescription standards, and availability of homeopathic medicines vary across countries and jurisdictions; international patients are responsible for ensuring compliance with local laws in their country of residence.
           </p>
           <p>
-            <strong>Privacy &amp; V1 Communication Channels:</strong> Information submitted through the booking form is sent to <strong>drmanjeetkaurmhp@gmail.com</strong> solely for appointment coordination and clinical intake review. Please avoid sending sensitive emergency details over email. For non-emergency scheduling assistance during clinic hours (<strong>10:00 AM – 6:00 PM IST, all 7 days</strong>), contact <strong>+91 86995-86000</strong> or <strong>drmanjeetkaurmhp@gmail.com</strong>. WhatsApp enquiry support will be introduced in a future update.
+            <strong>Privacy &amp; Communication:</strong> This static website does not transmit booking data to a clinic server. If you choose to prepare an email request, your device's email application opens with the scheduling details you entered; you must review and send it. Email is not a secure channel for detailed medical records, so do not include symptoms, diagnoses, medication lists, test reports, or other sensitive health information in the initial request. Read our <a href="privacy.html">Privacy Policy</a>. For scheduling assistance, contact <strong>+91 86995-86000</strong> or <strong>drmanjeetkaurmhp@gmail.com</strong>.
           </p>
         </div>
       </div>
@@ -409,7 +396,7 @@
         <h4>Contact (V1)</h4>
         <p>Phone: <a href="tel:+918699586000">+91 86995-86000</a></p>
         <p>Email: <a href="mailto:drmanjeetkaurmhp@gmail.com">drmanjeetkaurmhp@gmail.com</a></p>
-        <p class="footer-note">WhatsApp enquiry coming in a future update.</p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -417,6 +404,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

@@ -28,14 +28,14 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   background-color: var(--bg-page);
   color: var(--ink);
   line-height: 1.65;
 }
 
 h1, h2, h3, .brand-name {
-  font-family: 'Lora', Georgia, serif;
+  font-family: Georgia, 'Times New Roman', serif;
   color: var(--ink);
   line-height: 1.25;
   margin-top: 0;
@@ -831,3 +831,16 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Privacy-first booking notice */
+.privacy-reminder {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  background: var(--bg-alt);
+  color: var(--ink-muted);
+}
+.privacy-reminder strong, .privacy-reminder span { display: block; }
+.privacy-reminder strong { color: var(--ink); margin-bottom: 0.25rem; }
