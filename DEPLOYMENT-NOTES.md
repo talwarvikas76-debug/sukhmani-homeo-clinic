@@ -19,3 +19,9 @@
 
 ## Deploy
 Commit and push the updated files to the connected GitHub repository's production branch. Vercel should deploy the static files and apply the headers in `vercel.json`. After deployment, test the homepage, privacy page, mobile menu, emergency gate, date minimum, email draft, and response headers.
+
+
+## Branding update
+- Added the supplied Sukhmani Homeo Clinic logo at `assets/sukhmani-homeo-clinic-logo.webp`.
+- Added a compact emblem favicon at `assets/favicon.webp`.
+- Updated the header, browser favicon, theme color, and Open Graph preview metadata.
